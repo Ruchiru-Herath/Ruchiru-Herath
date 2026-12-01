@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ruchiru Herath 👋
 
-<!--
-**Ruchiru-Herath/Ruchiru-Herath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD researcher at the **University of Lancashire, UK**, working on coastal vulnerability, climate change and sediment dynamics, with a focus on Sri Lanka's northwest coast (Mannar / Adam's Bridge).
 
-Here are some ideas to get you started:
+### 🔬 Research interests
+- Coastal vulnerability assessment
+- Climate change and tropical cyclone impacts
+- Sediment transport and grain-size analysis
+- AI and machine learning applications in coastal hazards
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📄 Profiles
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--1118--0743-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-1118-0743)
+
+### 📫 Contact
+rdhherath-mudiyansel@lancashire.ac.uk
