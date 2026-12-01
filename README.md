@@ -1,6 +1,6 @@
 # Hi, I'm Ruchiru Herath 👋
 
-PhD researcher at the **University of Lancashire, UK**, working on coastal vulnerability, climate change and sediment dynamics, with a focus on Sri Lanka's northwest coast (Mannar / Adam's Bridge).
+PhD researcher at the **University of Lancashire, UK**, working on coastal vulnerability, climate change and sediment dynamics.
 
 ### 🔬 Research interests
 - Coastal vulnerability assessment
